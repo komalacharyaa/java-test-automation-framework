@@ -1,9 +1,4 @@
 ![A simple Test Automation Framework Skeleton with the essential dependencies](test-automation-framework-skeleton-header.png)
-
-Different applications and software require different solutions for automated testing. However, many of these frameworks require most of the same base components.
-
-As such, I've decided to create this **Test Automation Framework Skeleton** project. I've detailed exactly [how I created this project and how to use it on my blog](https://andreidobra.com/blog/full-stack-test-automation-framework-skeleton). For more automation tips, tricks, and videos, check out my personal website: https://andreidobra.com
-
 ---
 
 ### About the repo
@@ -42,8 +37,3 @@ Why is this separation in place? Ideally you want unit tests to be under the `te
 You also want integration tests or those that rely on more dependencies (such as a web browser) to be under the `integration-test` or `verify` commands. These can take longer to execute and, if they break, their failure should just be added to the test report at the end of the whole test suite execution.
 
 If you don't agree with this, modify the plugins inside the `pom.xml` file to suit your own preferences.
-
----
-Feel free to fork this repo or use it as your base for your framework. For more automation tips, tricks, and videos, check out my personal website: https://andreidobra.com
-
-Header image originally from [Undraw](https://undraw.co/), modified by me.
